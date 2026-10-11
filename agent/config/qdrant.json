@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "server_version": "1.19.0",
+  "distance": "Cosine",
+  "vector_size": 4096,
+  "payload_indexes": [{"field": "doc_id", "schema": "keyword"}],
+  "batch_size": 64
+}

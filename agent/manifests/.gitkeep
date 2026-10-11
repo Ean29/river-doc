@@ -1,0 +1,4 @@
+# Embedding artifact manifests are written here by
+# `python -m agent.embeddings.build_embeddings`. They are build products, not source.
+# This placeholder only keeps the directory present, because the agent run-time
+# identity check reads manifests/<artifact_id>.json from this path.

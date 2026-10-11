@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "model": "your-model-name",
+  "output_mode": "direct_agent",
+  "embedding_model": "your-embedding-model",
+  "artifact_id": "your-artifact-id",
+  "max_turns": 32,
+  "main_max_turns": 40,
+  "direct_max_turns": 40,
+  "direct_max_searches": 3,
+  "temperature": 0,
+  "max_tokens": 8192,
+  "parallel_tool_calls": true,
+  "embedding_batch_size": 32,
+  "embedding_max_concurrency": 64,
+  "retrieval": {
+    "scope": "document",
+    "method": "rrf",
+    "candidate_content_type": null,
+    "top_k": 10,
+    "point_top_k": 40,
+    "rrf_k": 60,
+    "exact": false,
+    "agent_render_page_evidence": true,
+    "agent_include_ocr_text": false,
+    "agent_ocr_format": "plain_text"
+  }
+}
